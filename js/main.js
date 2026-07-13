@@ -147,6 +147,7 @@
     'hero.h2': 'Kitchen <b>12:30–14:00</b> and <b>20:00–22:00</b>.',
     'hero.h3': 'Monday to Friday, <b>business lunch € 25</b>.',
     'hero.m1s': 'Michelin', 'hero.m1': 'listed in the Guide', 'hero.m2': '918 Google reviews', 'hero.m3': 'steps from Turro',
+    'hero.scroll': 'Discover', 'film.cap': 'The marble cocktail bar · over 200 labels',
 
     'kitchen.kicker': 'The kitchen',
     'kitchen.t1': 'Ingredients, technique,', 'kitchen.t2': 'and a touch of play.',

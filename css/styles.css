@@ -120,6 +120,16 @@ html.no-js #intro,html.reduce-motion #intro{display:none}
 .hero__meta li{display:flex;flex-direction:column}
 .hero__meta strong{font-family:var(--f-display);font-size:1.5rem;font-weight:600;line-height:1;color:var(--ink)}
 .hero__meta span{font-size:.76rem;color:var(--muted);margin-top:.3rem;max-width:18ch}
+.hero__scroll{display:inline-flex;align-items:center;gap:.5rem;margin-top:2.4rem;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.hero__scroll::after{content:"↓";font-size:.95rem}
+
+/* ============================================================ FILM / BANDA ATMOSFERA */
+.film{position:relative;height:min(66vh,600px);overflow:hidden}
+.film img{width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.film::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(23,20,15,.6),rgba(23,20,15,.05) 45%,transparent 70%)}
+.film__cap{position:absolute;left:var(--gutter);bottom:2rem;z-index:2;color:var(--bone);display:flex;flex-direction:column;gap:.35rem}
+.film__cap .wordmark{color:var(--gold-lit);font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:.2em}
+.film__cap>span:last-child{font-size:.86rem;letter-spacing:.04em;text-shadow:0 1px 10px rgba(0,0,0,.6)}
 
 /* ============================================================ SECTION SHELL */
 .kitchen,.gallery-sec,.reviews,.where,.faq{max-width:var(--wrap);margin:0 auto;padding:clamp(4rem,8vw,7rem) var(--gutter)}
