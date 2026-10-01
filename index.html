@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
 <title>Manna — Cucina italiana creativa a NoLo, Milano | Chef Matteo Fronduti</title>
 <meta name="description" content="Manna, ristorante di cucina italiana creativa a NoLo (Piazzale Governo Provvisorio 6, Milano). I piatti d'autore di Matteo Fronduti, cocktail bar e sala rétro-chic. Segnalato dalla Guida Michelin, 4,5★ su 918 recensioni. Pranzo, cena e pranzo di lavoro 25€.">
 <meta name="theme-color" content="#B0AEA4">
@@ -26,9 +27,7 @@
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts/fonts.css?v=1">
 
 <link rel="stylesheet" href="css/styles.css?v=2">
 <script>document.documentElement.className = document.documentElement.className.replace('no-js','js');</script>
@@ -52,12 +51,41 @@
     "postalCode": "20127",
     "addressCountry": "IT"
   },
-  "geo": { "@type": "GeoCoordinates", "latitude": 45.4981161, "longitude": 9.2254103 },
-  "sameAs": ["https://www.instagram.com/mannamilano/"],
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.5", "reviewCount": "918", "bestRating": "5" },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 45.4981161,
+    "longitude": 9.2254103
+  },
+  "sameAs": [
+    "https://www.instagram.com/mannamilano/"
+  ],
   "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "12:30", "closes": "14:00" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "20:00", "closes": "22:00" }
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "12:30",
+      "closes": "14:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "20:00",
+      "closes": "22:00"
+    }
   ]
 }
 </script>
@@ -294,7 +322,7 @@
         <figure class="where__facade">
           <img src="img/place/sala.jpg" width="1400" height="1050" alt="La sala di Manna" loading="lazy">
         </figure>
-        <iframe title="Mappa — Manna, Piazzale Governo Provvisorio 6, Milano" src="https://www.google.com/maps?q=Piazzale%20Governo%20Provvisorio%206,%2020127%20Milano&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="mappa-clic" data-mappa-clic style="--mappa-h: 320px"><template><iframe title="Mappa — Manna, Piazzale Governo Provvisorio 6, Milano" src="https://www.google.com/maps?q=Piazzale%20Governo%20Provvisorio%206,%2020127%20Milano&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></template><div class="mappa-clic__velo"><a class="mappa-clic__btn" href="https://www.google.com/maps/search/?api=1&amp;query=Piazzale%20Governo%20Provvisorio%206%2C%2020127%20Milano" target="_blank" rel="noopener">Mostra la mappa</a><p class="mappa-clic__nota">La mappa è di Google: aprendola, Google riceve il tuo indirizzo IP e può usare i suoi cookie.</p></div></div>
       </div>
     </div>
   </section>
@@ -330,6 +358,7 @@
     <p data-i18n="foot.demo">Sito dimostrativo realizzato da Bespoke Studio · dati pubblici (Google). Foto © Manna.</p>
     <a href="#top" class="foot__up" data-i18n="foot.up">Torna su ↑</a>
   </div>
+  <p class="privacy-link"><a href="privacy.html">Privacy</a></p>
 </footer>
 
 <div class="action-bar" aria-label="Azioni rapide">
@@ -346,5 +375,6 @@
 </div>
 
 <script src="js/main.js?v=2"></script>
+<script src="js/mappa-clic.js?v=1" defer></script>
 </body>
 </html>
